@@ -56,7 +56,7 @@ fi
 module_of() {
   local dir="$1"
   while :; do
-    if printf '%s\n' "${modules}" | grep -qxF -- "${dir}"; then
+    if grep -qxF -- "${dir}" <<<"${modules}"; then
       printf '%s\n' "${dir}"
       return
     fi

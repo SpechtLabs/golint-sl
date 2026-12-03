@@ -27,7 +27,7 @@ actionlint = "1.7.12"
 # actionlint runs shellcheck on every `run:` script when it's on PATH, and
 # silently skips them when it isn't. The shell-lint task checks the pre-commit
 # hook script with it too.
-shellcheck = "0.11.0"
+shellcheck = "0.12.0"
 
 # Release tooling. GoReleaser signs the checksums and the container images
 # with cosign.
