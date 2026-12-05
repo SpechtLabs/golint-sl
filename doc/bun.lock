@@ -9,7 +9,7 @@
       },
       "devDependencies": {
         "@vuepress/bundler-vite": "2.0.0-rc.33",
-        "@vuepress/plugin-register-components": "2.0.0-rc.142",
+        "@vuepress/plugin-register-components": "2.0.0-rc.143",
         "http-server": "^14.1.1",
         "sass-embedded": "^1.108.2",
         "typescript": "^6.0.3",
@@ -18,7 +18,7 @@
         "vuepress-theme-plume": "1.0.0-rc.220",
       },
       "optionalDependencies": {
-        "@rollup/rollup-linux-x64-gnu": "^4.69.3",
+        "@rollup/rollup-linux-x64-gnu": "^4.70.0",
         "sass-embedded-linux-x64": "latest",
       },
     },
@@ -210,7 +210,7 @@
 
     "@rolldown/pluginutils": ["@rolldown/pluginutils@1.1.1", "", {}, "sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA=="],
 
-    "@rollup/rollup-linux-x64-gnu": ["@rollup/rollup-linux-x64-gnu@4.69.3", "", { "os": "linux", "cpu": "x64", "libc": "glibc" }, "sha512-uBpTadP1uQZZvVe+AV4dsTwNfs1H92Ra231OcHW2PVOYdW83PS899Wr3bXGbJO5erxWVfiZ70oPnhCPJ5utL3A=="],
+    "@rollup/rollup-linux-x64-gnu": ["@rollup/rollup-linux-x64-gnu@4.70.0", "", { "os": "linux", "cpu": "x64", "libc": "glibc" }, "sha512-HtW1O4zOk0cxfRk4U2WLz1D3K7xYkSFj5uNo3ggK1yCS8qt08q5lQxSwkJifS8QF1TmbkikaY3ScoMt4vITWeg=="],
 
     "@shikijs/colorized-brackets": ["@shikijs/colorized-brackets@4.6.0", "", { "dependencies": { "shiki": "4.6.0" } }, "sha512-tkvbua8MzWVMHBcc9mx8zgEqV1C2aaaOQ0BWhMUgifpJb1Qh3VLSQoYXIJcQp5ANd4wjtHvNwrAbY90t6coMZQ=="],
 
@@ -404,7 +404,7 @@
 
     "@vuepress/plugin-reading-time": ["@vuepress/plugin-reading-time@2.0.0-rc.142", "", { "dependencies": { "@vuepress/helper": "2.0.0-rc.142", "vue": "^3.5.46" }, "peerDependencies": { "vuepress": "2.0.0-rc.33" } }, "sha512-4raLzOAdTn95/r/vrlIdeSkBbqoMJKEGJb0svTisrf8ICOjpt/6lnDvnFf37tpozQuAAO86tV9TWMEvfCYZFLg=="],
 
-    "@vuepress/plugin-register-components": ["@vuepress/plugin-register-components@2.0.0-rc.142", "", { "dependencies": { "chokidar": "^6.0.0", "picomatch": "^4.0.7" }, "peerDependencies": { "vuepress": "2.0.0-rc.33" } }, "sha512-MXOkMWSeSRIaOZ/nZLL3HCmaGMhtmzvBHK5wQEyOKhNiLK6eZRPwe2ni0D9p4VQwtyqklFFBrFdE3GBdIfOACg=="],
+    "@vuepress/plugin-register-components": ["@vuepress/plugin-register-components@2.0.0-rc.143", "", { "dependencies": { "chokidar": "^6.0.0", "picomatch": "^4.0.7" }, "peerDependencies": { "vuepress": "2.0.0-rc.33" } }, "sha512-F7/W4731iGEqF6kQJFMl+cRGPiqo7fm70+u3Y8fnZG4Aw4dk2cN8IDsqMxC+5+ajsIO7b6BvNlcfWm7BdZ4sDg=="],
 
     "@vuepress/plugin-replace-assets": ["@vuepress/plugin-replace-assets@2.0.0-rc.142", "", { "dependencies": { "@vuepress/helper": "2.0.0-rc.142", "magic-string": "^1.4.5", "unplugin": "^3.7.0" }, "peerDependencies": { "vuepress": "2.0.0-rc.33" } }, "sha512-w4Sc8ZaYGA8BnSE0+zojvGeUrBu3J57/d3Mrt3ZSd+3AO7pf7NEBdTW6nHMxldbF9Gzr2BznzsRa8bbqkRxstg=="],
 
