@@ -18,7 +18,7 @@
         "vuepress-theme-plume": "1.0.0-rc.220",
       },
       "optionalDependencies": {
-        "@rollup/rollup-linux-x64-gnu": "^4.70.1",
+        "@rollup/rollup-linux-x64-gnu": "^4.70.2",
         "sass-embedded-linux-x64": "latest",
       },
     },
@@ -210,7 +210,7 @@
 
     "@rolldown/pluginutils": ["@rolldown/pluginutils@1.1.1", "", {}, "sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA=="],
 
-    "@rollup/rollup-linux-x64-gnu": ["@rollup/rollup-linux-x64-gnu@4.70.1", "", { "os": "linux", "cpu": "x64", "libc": "glibc" }, "sha512-4mCojUvhNFH2gs9JFCYz9kg572HR/WdKuiEMgRdgXsybencFq/mnEwiQYSwN6o/J2Zu6Z1cojTlaQuqxnFTnlw=="],
+    "@rollup/rollup-linux-x64-gnu": ["@rollup/rollup-linux-x64-gnu@4.70.2", "", { "os": "linux", "cpu": "x64", "libc": "glibc" }, "sha512-CSinGpzV571qR8QVGzfWCcI2HTuy6iIA/xyJslHbaG10Cv4nD7aGklxLwJNozEmE6kxe2zPsKp1MC2HTW73meA=="],
 
     "@shikijs/colorized-brackets": ["@shikijs/colorized-brackets@4.6.0", "", { "dependencies": { "shiki": "4.6.0" } }, "sha512-tkvbua8MzWVMHBcc9mx8zgEqV1C2aaaOQ0BWhMUgifpJb1Qh3VLSQoYXIJcQp5ANd4wjtHvNwrAbY90t6coMZQ=="],
 
