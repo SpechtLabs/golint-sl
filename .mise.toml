@@ -168,3 +168,8 @@ run = ["bun install", "bun run dev"]
 description = "Build the documentation website (the docs workflow's second job)"
 dir = "doc"
 run = ["bun install --frozen-lockfile", "bun run build"]
+
+[tasks.docs-check]
+description = "Open every built documentation page in Chrome and fail on script errors (CHROME= sets the path)"
+dir = "doc"
+run = "bun check-pages.ts"
